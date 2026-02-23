@@ -1,0 +1,35 @@
+.voiture-details-container {
+  display: flex;
+  align-items: flex-start; /* 🔧 important : aligne le haut */
+  justify-content: space-between;
+  flex-wrap: wrap;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 14px;
+  margin: 38px auto;
+  margin-left: 16px;
+  max-width: 1000px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #2c3e50;
+}
+
+.voiture-details-text {
+  flex: 1 1 55%;
+  margin-top: 0;  /* 🔧 évite tout décalage vers le bas */
+}
+
+.voiture-details-image {
+  flex: 0 1 40%;
+  max-width: 400px;
+  border-radius: 8px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+  object-fit: cover;
+  margin-top: 0; /* 🔧 empêche un décalage vertical */
+}
+.sidi {
+  margin-top: 24px;       /* ✅ Espace au-dessus du titre */
+  margin-left: 16px;
+  margin-top: 25px;    /* ✅ Espace en dessous du titre */ 
+}
+

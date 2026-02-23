@@ -1,0 +1,101 @@
+.sidebar-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-links li {
+  margin-bottom: 4px;
+  color: white;
+  font-size: 0.95rem;
+}
+
+.toggle-link {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  padding: 10px 15px;
+  transition: background-color 0.2s;
+  color: white;
+  text-decoration: none;
+}
+
+.toggle-link:hover {
+  background-color: #16a085;
+  border-radius: 4px;
+}
+
+.icon {
+  margin-right: 10px;
+  font-size: 1rem;
+}
+
+.arrow-icon {
+  margin-left: auto;
+  font-size: 0.9rem;
+}
+
+.sidebar-sublink {
+  display: flex;
+  align-items: center;
+  padding: 6px 30px;
+  font-size: 0.9rem;
+  color: white;
+  text-decoration: none;
+  margin: 2px 0;
+}
+
+.sidebar-sublink:hover {
+  background-color: #1abc9c;
+  border-radius: 4px;
+}
+
+.logout-button {
+  width: 100%;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-size: 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  text-align: left;
+  margin-top: 20px;
+}
+
+.logout-button:hover {
+  background-color: #c0392b;
+}
+.icon-car {
+  color: #a7868e; /* Bleu Dodger */
+}
+
+
+
+.icon-add {
+  color: #32CD32; /* Vert Lime */
+}
+
+.icon-edit {
+  color: #FFA500; /* Orange */
+}
+.icon-calendar {
+  color: #21b6e3; /* Indigo */
+}
+
+
+
+.icon-add {
+  color: #cec7d2; /* Vert Lime */
+}
+
+.icon-edit {
+  color: #527a54; /* Orange */
+}
+
+.icon-users {
+  color: #cd115f; /* Bleu Bootstrap */
+}
+
+
+

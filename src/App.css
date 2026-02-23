@@ -1,0 +1,14 @@
+.app-container {
+  display: flex;
+  flex-direction: row;
+}
+
+.main-content {
+  margin-top: 60px; /* hauteur de la Navbar */
+  margin-left: 200px; /* largeur de la Sidebar */
+  padding: 2rem;
+  width: calc(100% - 200px);
+  height: calc(100vh - 60px);
+  overflow-y: auto; /* Scroll seulement sur le contenu */
+}
+
